@@ -20,10 +20,10 @@ I enjoy turning ideas into interactive web experiences while continuously improv
 - HTML5
 - CSS3
 - JavaScript
-- React
+- React(basic)
 - mongoDb
-- node.js
-- express
+- postgresql
+
 
 **Tools**
 - Git
